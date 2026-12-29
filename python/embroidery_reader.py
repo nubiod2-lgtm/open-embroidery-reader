@@ -95,7 +95,7 @@ def generate_preview(pattern):
             pattern,
             png_buffer,
             {
-                "background": 0xFFFFFF,
+                "background": 0x090D16,
                 "linewidth": 1.0,
             },
         )

@@ -334,16 +334,16 @@ export default function App() {
                 )}
                 {viewMode === 'svg' && design.previewSVG && (
                   <div
-                    className="w-full h-full max-w-3xl max-h-[75vh] bg-white/95 rounded-2xl p-6 shadow-2xl flex items-center justify-center"
+                    className="w-full h-full max-w-3xl max-h-[75vh] bg-slate-900/40 border border-slate-800/70 rounded-2xl p-6 shadow-2xl flex items-center justify-center"
                     dangerouslySetInnerHTML={{ __html: design.previewSVG }}
                   />
                 )}
                 {viewMode === 'png' && design.previewBase64 && (
-                  <div className="bg-white/95 rounded-2xl p-6 shadow-2xl max-w-2xl max-h-[75vh] flex items-center justify-center">
+                  <div className="bg-slate-900/40 border border-slate-800/70 rounded-2xl p-6 shadow-2xl max-w-2xl max-h-[75vh] flex items-center justify-center">
                     <img
                       src={design.previewBase64}
                       alt="Embroidery Preview"
-                      className="max-w-full max-h-[65vh] object-contain"
+                      className="max-w-full max-h-[65vh] object-contain rounded-lg"
                     />
                   </div>
                 )}
