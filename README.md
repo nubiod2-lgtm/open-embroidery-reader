@@ -2,7 +2,7 @@
 
 Open-source reader, analyzer, converter, editor, and 3D WebGL viewer for standard machine embroidery files, built on top of [`pyembroidery`](https://github.com/EmbroidePy/pyembroidery) (MIT License).
 
-![Open Embroidery Studio](docs/screenshot.png)
+![Open Embroidery Studio](docs/screenshot.jpg)
 
 ## Supported Formats
 
